@@ -17,7 +17,7 @@ dependencies = [
     "httpx>=0.29.0",
     "sse-starlette>=3.7.1",
     "PyJWT>=2.15.1",
-    "Authlib>=1.9.10",
+    "Authlib>=1.9.11",
     "itsdangerous>=2.2.0",
     "prometheus-client>=0.26.0",
 ]
